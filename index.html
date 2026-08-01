@@ -1,1 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Wifey ❤️</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+overflow-x:hidden;
+background:linear-gradient(180deg,#030014,#13052e,#26094a);
+font-family:Arial,sans-serif;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+
+.stars{
+position:fixed;
+inset:0;
+background-image:radial-gradient(white 1px,transparent 1px);
+background-size:35px 35px;
+opacity:.5;
+animation:glow 3s infinite alternate;
+}
+
+
+@keyframes glow{
+from{opacity:.3}
+to{opacity:.8}
+}
+
+
+.container{
+position:relative;
+z-index:2;
+width:90%;
+max-width:750px;
+text-align:center;
+padding:20px;
+}
+
+
+h1{
+font-size:38px;
+color:#ff8fd8;
+text-shadow:0 0 25px #ff4fa3;
+}
+
+
+.month{
+margin-top:15px;
+font-size:22px;
+color:#ffd6f0;
+}
+
+
+.photo{
+width:190px;
+height:190px;
+object-fit:cover;
+border-radius:50%;
+margin:25px auto;
+display:block;
+border:4px solid #ff8fd8;
+box-shadow:0 0 30px #ff4fa3;
+}
+
+
+#typing{
+font-size:18px;
+line-height:1.8;
+white-space:pre-line;
+}
+
+
+button{
+margin-top:25px;
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:#ff4fa3;
+color:white;
+font-size:18px;
+cursor:pointer;
+box-shadow:0 0 25px #ff4fa3;
+}
+
+
+.letter{
+display:none;
+margin-top:25px;
+background:rgba(255,255,255,.12);
+padding:20px;
+border-radius:20px;
+line-height:1.8;
+backdrop-filter:blur(10px);
+}
+
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:15px;
+margin-top:25px;
+}
+
+
+.card{
+width:140px;
+height:100px;
+perspective:1000px;
+cursor:pointer;
+position:relative;
+}
+
+
+.card-inner{
+width:100%;
+height:100%;
+transition:.8s;
+transform-style:preserve-3d;
+}
+
+
+.card:hover .card-inner{
+transform:rotateY(180deg);
+}
+
+
+.front,.back{
+position:absolute;
+width:100%;
+height:100%;
+border-radius:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:10px;
+backface-visibility:hidden;
+background:rgba(255,255,255,.15);
+box-shadow:0 0 15px #ff4fa3;
+}
+
+
+.back{
+transform:rotateY(180deg);
+}
+
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:float 8s linear infinite;
+}
+
+
+@keyframes float{
+
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+
+100%{
+transform:translateY(-120vh);
+opacity:1;
+}
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+
+<div class="container">
+
+
+<h1>Hi Babu ❤️</h1>
+
+<div class="month">
+HAPPY 4th MONTHIVERSARY IN ADVANCE WIFEY JI ❤️🧿
+</div>
+
+
+<img src="IMG_1626.jpeg" class="photo" alt="Babu ❤️">
+
+
+<p id="typing"></p>
+
+
+<button onclick="openLetter()">Open My Heart 💌</button>
+
+
+<div class="letter" id="letter">
+
+<p>
+
+Babu ❤️
+
+<br><br>
+
+Sabse pehle... I'm sorry 🥺
+
+<br><br>
+
+Agar meri kisi baat se tumhe hurt hua hai,
+toh mujhe sach me bura lagta hai.
+Mera intention kabhi bhi tumhe dukhi karna nahi tha.
+
+<br><br>
+
+Tum meri life ka bahut special part ho ❤️
+
+Tumhari smile, tumhara nature aur tumhari care mere liye bahut precious hai.
+
+<br><br>
+
+Hamari choti choti memories mere liye hamesha special rahengi.
+
+Main bas chahta hu ki hum hamesha ek dusre ko samjhein aur khush rahein ❤️
+
+<br><br>
+
+I Love You Wifey ❤️🌷
+
+<br><br>
+
+Forever Yours,
+<br>
+Sujal ❤️♾️
+
+</p>
+
+</div>
+
+
+
+<div class="cards">
+
+
+<div class="card">
+<div class="card-inner">
+<div class="front">❤️ Smile</div>
+<div class="back">Tumhari smile meri favourite cheez hai ❤️</div>
+</div>
+</div>
+
+
+<div class="card">
+<div class="card-inner">
+<div class="front">🌷 Nature</div>
+<div class="back">Tumhara sweet nature tumhe special banata hai 🌷</div>
+</div>
+</div>
+
+
+<div class="card">
+<div class="card-inner">
+<div class="front">✨ Eyes</div>
+<div class="back">Tumhari aankhon me ek alag hi magic hai ✨</div>
+</div>
+</div>
+
+
+<div class="card">
+<div class="card-inner">
+<div class="front">💖 Care</div>
+<div class="back">Tumhari care mere liye bahut important hai 💖</div>
+</div>
+</div>
+
+
+<div class="card">
+<div class="card-inner">
+<div class="front">🥹 Memories</div>
+<div class="back">Hamari memories hamesha special rahengi ❤️</div>
+</div>
+</div>
+
+
+</div>
+
+
+</div>
+
+
+
+<script>
+
+
+let text=`Ek choti si baat kehni thi...
+
+Tum mere liye bahut special ho ❤️
+
+I Love You Wifey ❤️🌷
+
+Bas hamesha smile karti rehna 🥺`;
+
+
+let i=0;
+
+
+function typing(){
+
+if(i<text.length){
+
+document.getElementById("typing").innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(typing,50);
+
+}
+
+}
+
+typing();
+
+
+
+function openLetter(){
+
+document.getElementById("letter").style.display="block";
+
+
+for(let i=0;i<50;i++){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="❤️";
+
+heart.style.position="fixed";
+heart.style.left="50%";
+heart.style.top="50%";
+heart.style.fontSize="30px";
+
+heart.style.transition="2s";
+
+document.body.appendChild(heart);
+
+
+setTimeout(()=>{
+
+heart.style.transform=
+`translate(${Math.random()*600-300}px,${Math.random()*600-300}px)`;
+
+heart.style.opacity="0";
+
+},50);
+
+
+setTimeout(()=>{
+
+heart.remove();
+
+},2000);
+
+
+}
+
+}
+
+
+
+for(let i=0;i<40;i++){
+
+let h=document.createElement("div");
+
+h.className="heart";
+
+h.innerHTML="❤️";
+
+h.style.left=Math.random()*100+"%";
+
+h.style.animationDuration=(5+Math.random()*6)+"s";
+
+document.body.appendChild(h);
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
